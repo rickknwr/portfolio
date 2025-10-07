@@ -1,0 +1,39 @@
+---
+title: "Building a URL Shortening Service with Node.js and MongoDB"
+publishedAt: "2025-10-07"
+summary: "A full-featured URL shortening microservice built with Express.js and MongoDB, designed to convert long URLs into short, manageable links that redirect to the original source."
+images:
+  - "/images/projects/url-shortener/cover-01.jpg"
+  - "/images/projects/url-shortener/cover-02.jpg"
+team:
+  - name: "Ritwik Konwar"
+    role: "Backend Developer"
+    avatar: "/images/avatar.jpeg"
+    linkedIn: "https://www.linkedin.com/in/ritwik-konwar-0b95a5364/"
+---
+
+## Overview
+
+This project is a complete backend service that provides URL shortening functionality. Built with Node.js, Express.js, and MongoDB, it exposes a simple RESTful API to accept a long URL and return a unique, shortened version. When the shortened link is accessed, the service seamlessly redirects the user to the original destination.
+
+## Key Features
+
+- **RESTful API**: Implemented a clean API with a `POST` endpoint to create new short URLs and a `GET` endpoint that handles the redirection logic.
+- **Unique Code Generation**: Developed a mechanism to generate a unique, short alphanumeric code for every submitted URL, ensuring no collisions.
+- **Persistent Storage**: Utilized MongoDB to store the mapping between the original and shortened URLs, providing a fast and scalable data persistence layer.
+- **HTTP Redirection**: Engineered the core redirection logic to perform a 301 permanent redirect, which is efficient and SEO-friendly.
+
+## Technologies Used
+
+- **Node.js**: As the asynchronous JavaScript runtime environment for the server-side logic.
+- **Express.js**: For building the web server and routing the API endpoints.
+- **MongoDB**: As the NoSQL database to store and quickly retrieve URL data.
+- **Mongoose**: To model the application data and manage the connection with MongoDB.
+
+## Challenges and Learnings
+
+A primary challenge was designing an efficient algorithm for generating short codes that guarantees uniqueness at scale. This led to learning about collision detection and implementing database lookups to ensure no duplicate codes were ever generated. Another key learning was the importance of database indexing on the `shortCode` field to ensure fast lookup times, which is critical for a performant redirection service.
+
+## Outcome
+
+The result is a robust, functional, and scalable URL shortening microservice. This project serves as a strong demonstration of backend development skills, including API design, database management, and asynchronous programming in the Node.js ecosystem. It provides a solid foundation that could be expanded with features like custom URLs, analytics tracking, and API key management.

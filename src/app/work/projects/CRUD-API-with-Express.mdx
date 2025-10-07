@@ -1,0 +1,43 @@
+---
+title: "Building a Simple CRUD API with Express.js and In-Memory Storage"
+publishedAt: "2025-09-15"
+summary: "A fundamental RESTful API server using Express.js to manage a simple 'notes' resource, focusing on core CRUD operations and an in-memory data store for quick setup and demonstration."
+images:
+  - "/images/projects/crud-api/cover-01.jpg"
+  - "/images/projects/crud-api/cover-02.jpg"
+team:
+  - name: "Ritwik Konwar"
+    role: "Backend Developer"
+    avatar: "/images/avatar.jpeg"
+    linkedIn: "https://linkedin.com/in/your-linkedin-profile"
+---
+
+## Overview
+
+This project implements a basic yet fully functional RESTful API server designed to manage a simple resource, specifically "notes." Developed using Node.js and the Express.js framework, this API demonstrates fundamental Create, Read, Update, and Delete (CRUD) operations. A key aspect of this project is its use of a simple in-memory data store, which allows for rapid prototyping and a clear focus on server-side logic, routing, and request/response handling without the overhead of a persistent database.
+
+## Key Features
+
+- **RESTful Endpoints**: Established standard RESTful API endpoints for the "notes" resource, enabling clients to interact with the data in a predictable manner.
+- **CRUD Operations**: Fully implemented all four CRUD operations:
+  - **Create (POST /notes)**: Allows adding new notes to the collection.
+  - **Read (GET /notes, GET /notes/:id)**: Enables fetching all notes or a specific note by its unique ID.
+  - **Update (PUT /notes/:id)**: Provides functionality to modify an existing note.
+  - **Delete (DELETE /notes/:id)**: Facilitates the removal of a note from the store.
+- **Request and Response Handling**: Focused on correctly parsing incoming request bodies (JSON), validating essential data, and sending appropriate JSON responses with relevant HTTP status codes (e.g., 200 OK, 201 Created, 400 Bad Request, 404 Not Found).
+- **In-Memory Data Store**: Utilized a simple JavaScript array or object to simulate a database, storing the notes data directly in the server's memory. This approach highlights core backend logic without database complexities.
+- **Unique ID Generation**: Implemented a basic mechanism to assign a unique identifier to each new note, essential for managing individual resources.
+
+## Technologies Used
+
+- **Node.js**: As the server-side JavaScript runtime environment, providing the foundation for the application.
+- **Express.js**: The fast, unopinionated, minimalist web framework used for setting up the server, defining API routes, and handling middleware.
+- **UUID (or similar logic)**: A simple mechanism (e.g., `Math.random` combined with a timestamp, or a dedicated library like `uuid`) for generating unique IDs for notes.
+
+## Challenges and Learnings
+
+A primary challenge was ensuring proper error handling and returning meaningful error messages with correct HTTP status codes to the client. This involved learning to effectively use Express.js middleware for parsing request bodies and implementing conditional logic to validate data. Another significant learning curve was understanding how to manage an in-memory data store, including generating unique IDs and performing efficient lookups, updates, and deletions within a JavaScript array/object structure. This project reinforced the importance of clear API design and robust request/response flow.
+
+## Outcome
+
+The result is a lean, understandable, and fully functional CRUD API server for a "notes" resource. This project effectively demonstrates fundamental backend development principles, including API routing, data manipulation, and adherence to RESTful conventions. It serves as an excellent foundational example for anyone looking to understand how basic web servers are constructed with Node.js and Express.js, providing a stepping stone for more complex applications involving persistent databases and advanced features.
